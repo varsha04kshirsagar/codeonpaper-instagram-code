@@ -1,0 +1,366 @@
+Day,Date,Weekday,Phase,Type,Topic
+1,2026-12-27,Sun,1. AI foundations + Python for AI,Concept,"What is AI, really?"
+2,2026-12-28,Mon,1. AI foundations + Python for AI,Concept,AI vs ML vs Deep Learning
+3,2026-12-29,Tue,1. AI foundations + Python for AI,Concept,A short history of AI in 60 seconds
+4,2026-12-30,Wed,1. AI foundations + Python for AI,Concept,Narrow AI vs general AI
+5,2026-12-31,Thu,1. AI foundations + Python for AI,Concept,"How machines ""learn"" from data"
+6,2027-01-01,Fri,1. AI foundations + Python for AI,Code,"Set up Python for AI (Python, Jupyter, pip)"
+7,2027-01-02,Sat,1. AI foundations + Python for AI,Recap,Week 1 cheat sheet
+8,2027-01-03,Sun,1. AI foundations + Python for AI,Concept,Data: the fuel of AI
+9,2027-01-04,Mon,1. AI foundations + Python for AI,Concept,Features and labels
+10,2027-01-05,Tue,1. AI foundations + Python for AI,Concept,Training vs testing data
+11,2027-01-06,Wed,1. AI foundations + Python for AI,Concept,Supervised vs unsupervised vs reinforcement learning
+12,2027-01-07,Thu,1. AI foundations + Python for AI,Concept,"Python lists, dicts and loops for AI"
+13,2027-01-08,Fri,1. AI foundations + Python for AI,Code,NumPy arrays in 60 seconds
+14,2027-01-09,Sat,1. AI foundations + Python for AI,Recap,Week 2 cheat sheet
+15,2027-01-10,Sun,1. AI foundations + Python for AI,Concept,NumPy: vectorized math vs loops
+16,2027-01-11,Mon,1. AI foundations + Python for AI,Concept,"NumPy: shapes, reshape and broadcasting"
+17,2027-01-12,Tue,1. AI foundations + Python for AI,Concept,Pandas: DataFrames explained
+18,2027-01-13,Wed,1. AI foundations + Python for AI,Concept,"Pandas: filter, groupby and merge"
+19,2027-01-14,Thu,1. AI foundations + Python for AI,Concept,Cleaning messy data: missing values
+20,2027-01-15,Fri,1. AI foundations + Python for AI,Code,Clean a real CSV with Pandas
+21,2027-01-16,Sat,1. AI foundations + Python for AI,Recap,Week 3 cheat sheet
+22,2027-01-17,Sun,1. AI foundations + Python for AI,Concept,Matplotlib: your first chart
+23,2027-01-18,Mon,1. AI foundations + Python for AI,Concept,Visualize data before you model it
+24,2027-01-19,Tue,1. AI foundations + Python for AI,Concept,"Data types: numbers, categories, text, images"
+25,2027-01-20,Wed,1. AI foundations + Python for AI,Concept,Encoding categories (one-hot)
+26,2027-01-21,Thu,1. AI foundations + Python for AI,Concept,Scaling features: normalization vs standardization
+27,2027-01-22,Fri,1. AI foundations + Python for AI,Code,Explore a dataset end to end
+28,2027-01-23,Sat,1. AI foundations + Python for AI,Recap,Week 4 cheat sheet
+29,2027-01-24,Sun,1. AI foundations + Python for AI,Project,Mini project: Analyze a dataset with Pandas
+30,2027-01-25,Mon,1. AI foundations + Python for AI,Recap,Phase 1 recap: AI foundations
+31,2027-01-26,Tue,2. Math for AI,Concept,Vectors explained visually
+32,2027-01-27,Wed,2. Math for AI,Concept,Vector length and direction
+33,2027-01-28,Thu,2. Math for AI,Concept,Dot product and similarity
+34,2027-01-29,Fri,2. Math for AI,Concept,Matrices as transformations
+35,2027-01-30,Sat,2. Math for AI,Concept,Matrix multiplication
+36,2027-01-31,Sun,2. Math for AI,Code,Linear algebra in NumPy
+37,2027-02-01,Mon,2. Math for AI,Recap,Vectors and matrices
+38,2027-02-02,Tue,2. Math for AI,Concept,"Identity, inverse and transpose"
+39,2027-02-03,Wed,2. Math for AI,Concept,Eigenvectors in plain words
+40,2027-02-04,Thu,2. Math for AI,Concept,Functions and slopes
+41,2027-02-05,Fri,2. Math for AI,Concept,Derivatives explained
+42,2027-02-06,Sat,2. Math for AI,Concept,Partial derivatives
+43,2027-02-07,Sun,2. Math for AI,Code,Compute a gradient in Python
+44,2027-02-08,Mon,2. Math for AI,Recap,Calculus for AI
+45,2027-02-09,Tue,2. Math for AI,Concept,The chain rule (backprop's secret)
+46,2027-02-10,Wed,2. Math for AI,Concept,Gradient descent intuition
+47,2027-02-11,Thu,2. Math for AI,Concept,Learning rate: too big vs too small
+48,2027-02-12,Fri,2. Math for AI,Concept,Probability basics
+49,2027-02-13,Sat,2. Math for AI,Concept,Conditional probability
+50,2027-02-14,Sun,2. Math for AI,Concept,Bayes' theorem with an example
+51,2027-02-15,Mon,2. Math for AI,Code,Gradient descent from scratch
+52,2027-02-16,Tue,2. Math for AI,Recap,Optimization and probability
+53,2027-02-17,Wed,2. Math for AI,Concept,"Mean, median and variance"
+54,2027-02-18,Thu,2. Math for AI,Concept,The normal distribution
+55,2027-02-19,Fri,2. Math for AI,Concept,Correlation vs causation
+56,2027-02-20,Sat,2. Math for AI,Concept,Sampling and bias
+57,2027-02-21,Sun,2. Math for AI,Concept,Log and exp in machine learning
+58,2027-02-22,Mon,2. Math for AI,Code,Statistics with NumPy
+59,2027-02-23,Tue,2. Math for AI,Project,Mini project: Fit a line with gradient descent
+60,2027-02-24,Wed,2. Math for AI,Recap,Phase 2 recap: Math for AI
+61,2027-02-25,Thu,3. Classic machine learning,Concept,The ML workflow step by step
+62,2027-02-26,Fri,3. Classic machine learning,Concept,Linear regression
+63,2027-02-27,Sat,3. Classic machine learning,Concept,Loss functions: MSE
+64,2027-02-28,Sun,3. Classic machine learning,Concept,Overfitting vs underfitting
+65,2027-03-01,Mon,3. Classic machine learning,Concept,"Train, validation and test split"
+66,2027-03-02,Tue,3. Classic machine learning,Code,Linear regression with scikit-learn
+67,2027-03-03,Wed,3. Classic machine learning,Recap,Regression basics
+68,2027-03-04,Thu,3. Classic machine learning,Concept,Logistic regression
+69,2027-03-05,Fri,3. Classic machine learning,Concept,"Accuracy, precision and recall"
+70,2027-03-06,Sat,3. Classic machine learning,Concept,The confusion matrix
+71,2027-03-07,Sun,3. Classic machine learning,Concept,F1 score and ROC-AUC
+72,2027-03-08,Mon,3. Classic machine learning,Concept,K-nearest neighbors
+73,2027-03-09,Tue,3. Classic machine learning,Code,Build a spam classifier
+74,2027-03-10,Wed,3. Classic machine learning,Recap,Classification
+75,2027-03-11,Thu,3. Classic machine learning,Concept,Decision trees
+76,2027-03-12,Fri,3. Classic machine learning,Concept,Random forests
+77,2027-03-13,Sat,3. Classic machine learning,Concept,Gradient boosting (XGBoost)
+78,2027-03-14,Sun,3. Classic machine learning,Concept,Support vector machines
+79,2027-03-15,Mon,3. Classic machine learning,Concept,Naive Bayes
+80,2027-03-16,Tue,3. Classic machine learning,Code,Compare 5 classifiers
+81,2027-03-17,Wed,3. Classic machine learning,Recap,Tree and kernel models
+82,2027-03-18,Thu,3. Classic machine learning,Concept,Cross-validation
+83,2027-03-19,Fri,3. Classic machine learning,Concept,Hyperparameter tuning
+84,2027-03-20,Sat,3. Classic machine learning,Concept,Regularization: L1 vs L2
+85,2027-03-21,Sun,3. Classic machine learning,Concept,K-means clustering
+86,2027-03-22,Mon,3. Classic machine learning,Concept,PCA: reducing dimensions
+87,2027-03-23,Tue,3. Classic machine learning,Code,Customer segmentation with k-means
+88,2027-03-24,Wed,3. Classic machine learning,Recap,Model tuning and clustering
+89,2027-03-25,Thu,3. Classic machine learning,Project,Mini project: House price predictor
+90,2027-03-26,Fri,3. Classic machine learning,Recap,Phase 3 recap: Classic ML
+91,2027-03-27,Sat,4. Deep learning basics,Concept,What is a neural network?
+92,2027-03-28,Sun,4. Deep learning basics,Concept,The artificial neuron
+93,2027-03-29,Mon,4. Deep learning basics,Concept,"Activation functions: ReLU, sigmoid, softmax"
+94,2027-03-30,Tue,4. Deep learning basics,Concept,"Layers: input, hidden, output"
+95,2027-03-31,Wed,4. Deep learning basics,Concept,The forward pass
+96,2027-04-01,Thu,4. Deep learning basics,Code,A neuron in pure Python
+97,2027-04-02,Fri,4. Deep learning basics,Recap,Neural network basics
+98,2027-04-03,Sat,4. Deep learning basics,Concept,Loss functions for deep learning
+99,2027-04-04,Sun,4. Deep learning basics,Concept,Backpropagation explained
+100,2027-04-05,Mon,4. Deep learning basics,Concept,Optimizers: SGD vs Adam
+101,2027-04-06,Tue,4. Deep learning basics,Concept,"Epochs, batches and iterations"
+102,2027-04-07,Wed,4. Deep learning basics,Concept,Vanishing and exploding gradients
+103,2027-04-08,Thu,4. Deep learning basics,Code,PyTorch tensors
+104,2027-04-09,Fri,4. Deep learning basics,Recap,How networks learn
+105,2027-04-10,Sat,4. Deep learning basics,Concept,PyTorch: building a model
+106,2027-04-11,Sun,4. Deep learning basics,Concept,The training loop
+107,2027-04-12,Mon,4. Deep learning basics,Concept,Dropout
+108,2027-04-13,Tue,4. Deep learning basics,Concept,Batch normalization
+109,2027-04-14,Wed,4. Deep learning basics,Concept,Weight initialization
+110,2027-04-15,Thu,4. Deep learning basics,Code,Train a network on MNIST
+111,2027-04-16,Fri,4. Deep learning basics,Recap,Training deep networks
+112,2027-04-17,Sat,4. Deep learning basics,Concept,Learning rate schedules
+113,2027-04-18,Sun,4. Deep learning basics,Concept,Early stopping
+114,2027-04-19,Mon,4. Deep learning basics,Concept,Why deep learning needs GPUs
+115,2027-04-20,Tue,4. Deep learning basics,Concept,Saving and loading models
+116,2027-04-21,Wed,4. Deep learning basics,Concept,Debugging a model that won't learn
+117,2027-04-22,Thu,4. Deep learning basics,Code,Improve your MNIST model
+118,2027-04-23,Fri,4. Deep learning basics,Recap,Training tips
+119,2027-04-24,Sat,4. Deep learning basics,Project,Mini project: Handwritten digit app
+120,2027-04-25,Sun,4. Deep learning basics,Recap,Phase 4 recap: Deep learning
+121,2027-04-26,Mon,5. Computer vision,Concept,How computers see images (pixels)
+122,2027-04-27,Tue,5. Computer vision,Concept,Convolution explained
+123,2027-04-28,Wed,5. Computer vision,Concept,Filters and feature maps
+124,2027-04-29,Thu,5. Computer vision,Concept,Pooling
+125,2027-04-30,Fri,5. Computer vision,Concept,CNN architecture
+126,2027-05-01,Sat,5. Computer vision,Code,Your first CNN in PyTorch
+127,2027-05-02,Sun,5. Computer vision,Recap,CNN basics
+128,2027-05-03,Mon,5. Computer vision,Concept,Famous CNNs: LeNet to ResNet
+129,2027-05-04,Tue,5. Computer vision,Concept,Residual connections
+130,2027-05-05,Wed,5. Computer vision,Concept,Data augmentation
+131,2027-05-06,Thu,5. Computer vision,Concept,Transfer learning
+132,2027-05-07,Fri,5. Computer vision,Concept,Fine-tuning a pretrained model
+133,2027-05-08,Sat,5. Computer vision,Code,Cat vs dog with transfer learning
+134,2027-05-09,Sun,5. Computer vision,Recap,Modern CNNs
+135,2027-05-10,Mon,5. Computer vision,Concept,Classification vs detection vs segmentation
+136,2027-05-11,Tue,5. Computer vision,Concept,Object detection: bounding boxes
+137,2027-05-12,Wed,5. Computer vision,Concept,YOLO explained
+138,2027-05-13,Thu,5. Computer vision,Concept,IoU and non-max suppression
+139,2027-05-14,Fri,5. Computer vision,Concept,Image segmentation (U-Net)
+140,2027-05-15,Sat,5. Computer vision,Code,Run YOLO on your photos
+141,2027-05-16,Sun,5. Computer vision,Recap,Detection and segmentation
+142,2027-05-17,Mon,5. Computer vision,Concept,Face detection vs recognition (and privacy)
+143,2027-05-18,Tue,5. Computer vision,Concept,OCR: reading text in images
+144,2027-05-19,Wed,5. Computer vision,Concept,Vision Transformers (ViT)
+145,2027-05-20,Thu,5. Computer vision,Concept,CLIP: images meet text
+146,2027-05-21,Fri,5. Computer vision,Concept,Evaluating vision models
+147,2027-05-22,Sat,5. Computer vision,Code,OCR with Python
+148,2027-05-23,Sun,5. Computer vision,Recap,Advanced vision
+149,2027-05-24,Mon,5. Computer vision,Project,Mini project: Image classifier web app
+150,2027-05-25,Tue,5. Computer vision,Recap,Phase 5 recap: Computer vision
+151,2027-05-26,Wed,6. NLP and sequences,Concept,What is NLP?
+152,2027-05-27,Thu,6. NLP and sequences,Concept,Text preprocessing
+153,2027-05-28,Fri,6. NLP and sequences,Concept,Tokenization
+154,2027-05-29,Sat,6. NLP and sequences,Concept,Bag of words and TF-IDF
+155,2027-05-30,Sun,6. NLP and sequences,Concept,Sentiment analysis basics
+156,2027-05-31,Mon,6. NLP and sequences,Code,Sentiment classifier with TF-IDF
+157,2027-06-01,Tue,6. NLP and sequences,Recap,Classic NLP
+158,2027-06-02,Wed,6. NLP and sequences,Concept,Word embeddings
+159,2027-06-03,Thu,6. NLP and sequences,Concept,Word2Vec: king - man + woman
+160,2027-06-04,Fri,6. NLP and sequences,Concept,Cosine similarity for text
+161,2027-06-05,Sat,6. NLP and sequences,Concept,Sequence data: why order matters
+162,2027-06-06,Sun,6. NLP and sequences,Concept,RNNs explained
+163,2027-06-07,Mon,6. NLP and sequences,Code,Explore word embeddings
+164,2027-06-08,Tue,6. NLP and sequences,Recap,Embeddings and RNNs
+165,2027-06-09,Wed,6. NLP and sequences,Concept,The vanishing gradient in RNNs
+166,2027-06-10,Thu,6. NLP and sequences,Concept,LSTMs
+167,2027-06-11,Fri,6. NLP and sequences,Concept,GRUs
+168,2027-06-12,Sat,6. NLP and sequences,Concept,Seq2seq models
+169,2027-06-13,Sun,6. NLP and sequences,Concept,Machine translation basics
+170,2027-06-14,Mon,6. NLP and sequences,Code,Text generation with an LSTM
+171,2027-06-15,Tue,6. NLP and sequences,Recap,Sequence models
+172,2027-06-16,Wed,6. NLP and sequences,Concept,The attention idea
+173,2027-06-17,Thu,6. NLP and sequences,Concept,Attention as a lookup
+174,2027-06-18,Fri,6. NLP and sequences,Concept,Named entity recognition
+175,2027-06-19,Sat,6. NLP and sequences,Concept,Text classification in practice
+176,2027-06-20,Sun,6. NLP and sequences,Concept,Subword tokenization (BPE)
+177,2027-06-21,Mon,6. NLP and sequences,Code,Build a BPE tokenizer
+178,2027-06-22,Tue,6. NLP and sequences,Recap,Attention and tokenizers
+179,2027-06-23,Wed,6. NLP and sequences,Project,Mini project: Review sentiment analyzer
+180,2027-06-24,Thu,6. NLP and sequences,Recap,Phase 6 recap: NLP
+181,2027-06-25,Fri,7. Transformers and LLMs,Concept,"""Attention Is All You Need"" in 60 seconds"
+182,2027-06-26,Sat,7. Transformers and LLMs,Concept,Self-attention step by step
+183,2027-06-27,Sun,7. Transformers and LLMs,Concept,"Queries, keys and values"
+184,2027-06-28,Mon,7. Transformers and LLMs,Concept,Multi-head attention
+185,2027-06-29,Tue,7. Transformers and LLMs,Concept,Positional encoding
+186,2027-06-30,Wed,7. Transformers and LLMs,Code,Self-attention in NumPy
+187,2027-07-01,Thu,7. Transformers and LLMs,Recap,Attention
+188,2027-07-02,Fri,7. Transformers and LLMs,Concept,The transformer block
+189,2027-07-03,Sat,7. Transformers and LLMs,Concept,Encoder vs decoder
+190,2027-07-04,Sun,7. Transformers and LLMs,Concept,BERT explained
+191,2027-07-05,Mon,7. Transformers and LLMs,Concept,GPT explained
+192,2027-07-06,Tue,7. Transformers and LLMs,Concept,How LLMs predict the next token
+193,2027-07-07,Wed,7. Transformers and LLMs,Code,Run a small open model
+194,2027-07-08,Thu,7. Transformers and LLMs,Recap,Transformer families
+195,2027-07-09,Fri,7. Transformers and LLMs,Concept,Pretraining on internet-scale text
+196,2027-07-10,Sat,7. Transformers and LLMs,Concept,Tokens and context windows
+197,2027-07-11,Sun,7. Transformers and LLMs,Concept,"Temperature, top-k and top-p"
+198,2027-07-12,Mon,7. Transformers and LLMs,Concept,Why LLMs hallucinate
+199,2027-07-13,Tue,7. Transformers and LLMs,Concept,Scaling laws
+200,2027-07-14,Wed,7. Transformers and LLMs,Code,Play with temperature
+201,2027-07-15,Thu,7. Transformers and LLMs,Recap,How LLMs behave
+202,2027-07-16,Fri,7. Transformers and LLMs,Concept,Instruction tuning
+203,2027-07-17,Sat,7. Transformers and LLMs,Concept,Chat models vs base models
+204,2027-07-18,Sun,7. Transformers and LLMs,Concept,Open vs closed models
+205,2027-07-19,Mon,7. Transformers and LLMs,Concept,Model sizes and parameters
+206,2027-07-20,Tue,7. Transformers and LLMs,Concept,Reasoning models
+207,2027-07-21,Wed,7. Transformers and LLMs,Code,Count tokens in Python
+208,2027-07-22,Thu,7. Transformers and LLMs,Recap,The LLM landscape
+209,2027-07-23,Fri,7. Transformers and LLMs,Project,Mini project: A tiny GPT from scratch
+210,2027-07-24,Sat,7. Transformers and LLMs,Recap,Phase 7 recap: Transformers and LLMs
+211,2027-07-25,Sun,8. Building with LLMs,Concept,Prompt engineering basics
+212,2027-07-26,Mon,8. Building with LLMs,Concept,Zero-shot vs few-shot prompting
+213,2027-07-27,Tue,8. Building with LLMs,Concept,Chain-of-thought prompting
+214,2027-07-28,Wed,8. Building with LLMs,Concept,System prompts
+215,2027-07-29,Thu,8. Building with LLMs,Concept,Prompt templates
+216,2027-07-30,Fri,8. Building with LLMs,Code,Call an LLM API in Python
+217,2027-07-31,Sat,8. Building with LLMs,Recap,Prompting
+218,2027-08-01,Sun,8. Building with LLMs,Concept,Structured output (JSON)
+219,2027-08-02,Mon,8. Building with LLMs,Concept,Tool use and function calling
+220,2027-08-03,Tue,8. Building with LLMs,Concept,Streaming responses
+221,2027-08-04,Wed,8. Building with LLMs,Concept,Handling errors and rate limits
+222,2027-08-05,Thu,8. Building with LLMs,Concept,Cost: tokens and pricing
+223,2027-08-06,Fri,8. Building with LLMs,Code,A chatbot in 20 lines
+224,2027-08-07,Sat,8. Building with LLMs,Recap,LLM APIs
+225,2027-08-08,Sun,8. Building with LLMs,Concept,Embeddings for search
+226,2027-08-09,Mon,8. Building with LLMs,Concept,Vector databases
+227,2027-08-10,Tue,8. Building with LLMs,Concept,Chunking documents
+228,2027-08-11,Wed,8. Building with LLMs,Concept,RAG explained
+229,2027-08-12,Thu,8. Building with LLMs,Concept,The RAG pipeline step by step
+230,2027-08-13,Fri,8. Building with LLMs,Code,RAG over your PDFs
+231,2027-08-14,Sat,8. Building with LLMs,Recap,RAG
+232,2027-08-15,Sun,8. Building with LLMs,Concept,Reranking
+233,2027-08-16,Mon,8. Building with LLMs,Concept,Hybrid search (keywords + vectors)
+234,2027-08-17,Tue,8. Building with LLMs,Concept,Evaluating RAG
+235,2027-08-18,Wed,8. Building with LLMs,Concept,Guardrails and prompt injection
+236,2027-08-19,Thu,8. Building with LLMs,Concept,LLM evaluation basics
+237,2027-08-20,Fri,8. Building with LLMs,Code,Evaluate your chatbot
+238,2027-08-21,Sat,8. Building with LLMs,Recap,Quality and safety
+239,2027-08-22,Sun,8. Building with LLMs,Project,Mini project: Chat with your notes app
+240,2027-08-23,Mon,8. Building with LLMs,Recap,Phase 8 recap: Building with LLMs
+241,2027-08-24,Tue,9. Fine-tuning + generative AI,Concept,Fine-tune vs prompt vs RAG: when to use which
+242,2027-08-25,Wed,9. Fine-tuning + generative AI,Concept,Fine-tuning explained
+243,2027-08-26,Thu,9. Fine-tuning + generative AI,Concept,Preparing a fine-tuning dataset
+244,2027-08-27,Fri,9. Fine-tuning + generative AI,Concept,LoRA
+245,2027-08-28,Sat,9. Fine-tuning + generative AI,Concept,QLoRA and quantization
+246,2027-08-29,Sun,9. Fine-tuning + generative AI,Code,Fine-tune a small model with LoRA
+247,2027-08-30,Mon,9. Fine-tuning + generative AI,Recap,Fine-tuning
+248,2027-08-31,Tue,9. Fine-tuning + generative AI,Concept,RLHF
+249,2027-09-01,Wed,9. Fine-tuning + generative AI,Concept,DPO
+250,2027-09-02,Thu,9. Fine-tuning + generative AI,Concept,Distillation
+251,2027-09-03,Fri,9. Fine-tuning + generative AI,Concept,Synthetic data
+252,2027-09-04,Sat,9. Fine-tuning + generative AI,Concept,Overfitting in fine-tuning
+253,2027-09-05,Sun,9. Fine-tuning + generative AI,Code,Build an instruction dataset
+254,2027-09-06,Mon,9. Fine-tuning + generative AI,Recap,Alignment and data
+255,2027-09-07,Tue,9. Fine-tuning + generative AI,Concept,Generative models overview
+256,2027-09-08,Wed,9. Fine-tuning + generative AI,Concept,GANs explained
+257,2027-09-09,Thu,9. Fine-tuning + generative AI,Concept,Variational autoencoders
+258,2027-09-10,Fri,9. Fine-tuning + generative AI,Concept,Diffusion models
+259,2027-09-11,Sat,9. Fine-tuning + generative AI,Concept,Text-to-image: how prompts become pictures
+260,2027-09-12,Sun,9. Fine-tuning + generative AI,Code,Generate images with diffusers
+261,2027-09-13,Mon,9. Fine-tuning + generative AI,Recap,Generative models
+262,2027-09-14,Tue,9. Fine-tuning + generative AI,Concept,Multimodal models
+263,2027-09-15,Wed,9. Fine-tuning + generative AI,Concept,Speech to text
+264,2027-09-16,Thu,9. Fine-tuning + generative AI,Concept,Text to speech
+265,2027-09-17,Fri,9. Fine-tuning + generative AI,Concept,Video generation basics
+266,2027-09-18,Sat,9. Fine-tuning + generative AI,Concept,Deepfakes and detection
+267,2027-09-19,Sun,9. Fine-tuning + generative AI,Code,Transcribe audio with Python
+268,2027-09-20,Mon,9. Fine-tuning + generative AI,Recap,Multimodal AI
+269,2027-09-21,Tue,9. Fine-tuning + generative AI,Project,Mini project: Voice note summarizer
+270,2027-09-22,Wed,9. Fine-tuning + generative AI,Recap,Phase 9 recap: Fine-tuning + GenAI
+271,2027-09-23,Thu,10. AI agents,Concept,What is an AI agent? (revisited)
+272,2027-09-24,Fri,10. AI agents,Concept,"The agent loop: think, act, observe"
+273,2027-09-25,Sat,10. AI agents,Concept,Tools: giving agents abilities
+274,2027-09-26,Sun,10. AI agents,Concept,Memory: short-term vs long-term
+275,2027-09-27,Mon,10. AI agents,Concept,Planning
+276,2027-09-28,Tue,10. AI agents,Code,Your first agent
+277,2027-09-29,Wed,10. AI agents,Recap,Agent basics
+278,2027-09-30,Thu,10. AI agents,Concept,The ReAct pattern
+279,2027-10-01,Fri,10. AI agents,Concept,Reflection and self-correction
+280,2027-10-02,Sat,10. AI agents,Concept,When should an agent stop?
+281,2027-10-03,Sun,10. AI agents,Concept,Multi-agent systems
+282,2027-10-04,Mon,10. AI agents,Concept,Orchestrator and worker agents
+283,2027-10-05,Tue,10. AI agents,Code,An agent with web search
+284,2027-10-06,Wed,10. AI agents,Recap,Agent patterns
+285,2027-10-07,Thu,10. AI agents,Concept,MCP: Model Context Protocol
+286,2027-10-08,Fri,10. AI agents,Concept,Building an MCP server
+287,2027-10-09,Sat,10. AI agents,Concept,Browser and computer-use agents
+288,2027-10-10,Sun,10. AI agents,Concept,Coding agents
+289,2027-10-11,Mon,10. AI agents,Concept,Agent safety and permissions
+290,2027-10-12,Tue,10. AI agents,Code,An agent that reads files
+291,2027-10-13,Wed,10. AI agents,Recap,Agent tooling
+292,2027-10-14,Thu,10. AI agents,Concept,Evaluating agents
+293,2027-10-15,Fri,10. AI agents,Concept,Cost and latency of agents
+294,2027-10-16,Sat,10. AI agents,Concept,Human in the loop
+295,2027-10-17,Sun,10. AI agents,Concept,Agent frameworks overview
+296,2027-10-18,Mon,10. AI agents,Concept,When NOT to use an agent
+297,2027-10-19,Tue,10. AI agents,Code,A multi-step research agent
+298,2027-10-20,Wed,10. AI agents,Recap,Agents in practice
+299,2027-10-21,Thu,10. AI agents,Project,Mini project: Personal assistant agent
+300,2027-10-22,Fri,10. AI agents,Recap,Phase 10 recap: AI agents
+301,2027-10-23,Sat,11. MLOps + production,Concept,From notebook to production
+302,2027-10-24,Sun,11. MLOps + production,Concept,Serving a model with FastAPI
+303,2027-10-25,Mon,11. MLOps + production,Concept,Docker for ML
+304,2027-10-26,Tue,11. MLOps + production,Concept,Model APIs: REST basics
+305,2027-10-27,Wed,11. MLOps + production,Concept,Batch vs real-time inference
+306,2027-10-28,Thu,11. MLOps + production,Code,Deploy a model with FastAPI
+307,2027-10-29,Fri,11. MLOps + production,Recap,Serving models
+308,2027-10-30,Sat,11. MLOps + production,Concept,Experiment tracking
+309,2027-10-31,Sun,11. MLOps + production,Concept,Data and model versioning
+310,2027-11-01,Mon,11. MLOps + production,Concept,CI/CD for ML
+311,2027-11-02,Tue,11. MLOps + production,Concept,Monitoring models in production
+312,2027-11-03,Wed,11. MLOps + production,Concept,Data drift
+313,2027-11-04,Thu,11. MLOps + production,Code,Dockerize your app
+314,2027-11-05,Fri,11. MLOps + production,Recap,ML lifecycle
+315,2027-11-06,Sat,11. MLOps + production,Concept,Latency optimization
+316,2027-11-07,Sun,11. MLOps + production,Concept,Quantization for inference
+317,2027-11-08,Mon,11. MLOps + production,Concept,Caching LLM responses
+318,2027-11-09,Tue,11. MLOps + production,Concept,GPUs vs CPUs vs TPUs
+319,2027-11-10,Wed,11. MLOps + production,Concept,Cloud deployment options
+320,2027-11-11,Thu,11. MLOps + production,Code,Add caching to an LLM app
+321,2027-11-12,Fri,11. MLOps + production,Recap,Speed and cost
+322,2027-11-13,Sat,11. MLOps + production,Concept,Logging and tracing LLM apps
+323,2027-11-14,Sun,11. MLOps + production,Concept,A/B testing models
+324,2027-11-15,Mon,11. MLOps + production,Concept,Scaling to many users
+325,2027-11-16,Tue,11. MLOps + production,Concept,Security basics for AI apps
+326,2027-11-17,Wed,11. MLOps + production,Concept,Cost monitoring
+327,2027-11-18,Thu,11. MLOps + production,Code,A monitoring dashboard
+328,2027-11-19,Fri,11. MLOps + production,Recap,Running AI at scale
+329,2027-11-20,Sat,11. MLOps + production,Project,Mini project: Deploy your RAG app
+330,2027-11-21,Sun,11. MLOps + production,Recap,Phase 11 recap: MLOps
+331,2027-11-22,Mon,"12. Responsible AI, career + capstone",Concept,Bias in AI
+332,2027-11-23,Tue,"12. Responsible AI, career + capstone",Concept,Fairness metrics
+333,2027-11-24,Wed,"12. Responsible AI, career + capstone",Concept,Hallucinations: detection and reduction
+334,2027-11-25,Thu,"12. Responsible AI, career + capstone",Concept,AI safety basics
+335,2027-11-26,Fri,"12. Responsible AI, career + capstone",Concept,Privacy and personal data
+336,2027-11-27,Sat,"12. Responsible AI, career + capstone",Code,Check a model for bias
+337,2027-11-28,Sun,"12. Responsible AI, career + capstone",Recap,Responsible AI
+338,2027-11-29,Mon,"12. Responsible AI, career + capstone",Concept,Explainable AI
+339,2027-11-30,Tue,"12. Responsible AI, career + capstone",Concept,Copyright and AI
+340,2027-12-01,Wed,"12. Responsible AI, career + capstone",Concept,AI regulation basics
+341,2027-12-02,Thu,"12. Responsible AI, career + capstone",Concept,AI and jobs
+342,2027-12-03,Fri,"12. Responsible AI, career + capstone",Concept,An ethics checklist for your projects
+343,2027-12-04,Sat,"12. Responsible AI, career + capstone",Code,Add citations to your RAG app
+344,2027-12-05,Sun,"12. Responsible AI, career + capstone",Recap,AI and society
+345,2027-12-06,Mon,"12. Responsible AI, career + capstone",Concept,AI career paths
+346,2027-12-07,Tue,"12. Responsible AI, career + capstone",Concept,Skills an AI engineer needs
+347,2027-12-08,Wed,"12. Responsible AI, career + capstone",Concept,Building a portfolio
+348,2027-12-09,Thu,"12. Responsible AI, career + capstone",Concept,GitHub tips for AI projects
+349,2027-12-10,Fri,"12. Responsible AI, career + capstone",Concept,A resume for AI roles
+350,2027-12-11,Sat,"12. Responsible AI, career + capstone",Code,Write a great project README
+351,2027-12-12,Sun,"12. Responsible AI, career + capstone",Recap,Career
+352,2027-12-13,Mon,"12. Responsible AI, career + capstone",Concept,Interview questions: ML basics
+353,2027-12-14,Tue,"12. Responsible AI, career + capstone",Concept,Interview questions: deep learning
+354,2027-12-15,Wed,"12. Responsible AI, career + capstone",Concept,Interview questions: LLMs
+355,2027-12-16,Thu,"12. Responsible AI, career + capstone",Concept,System design: an AI app
+356,2027-12-17,Fri,"12. Responsible AI, career + capstone",Project,Capstone part 1: plan
+357,2027-12-18,Sat,"12. Responsible AI, career + capstone",Project,Capstone part 2: build
+358,2027-12-19,Sun,"12. Responsible AI, career + capstone",Recap,Interview prep
+359,2027-12-20,Mon,"12. Responsible AI, career + capstone",Project,Capstone part 3: evaluate
+360,2027-12-21,Tue,"12. Responsible AI, career + capstone",Project,Capstone part 4: deploy
+361,2027-12-22,Wed,"12. Responsible AI, career + capstone",Project,Capstone part 5: demo
+362,2027-12-23,Thu,"12. Responsible AI, career + capstone",Concept,Top 10 AI concepts of the year
+363,2027-12-24,Fri,"12. Responsible AI, career + capstone",Concept,Your 365-day roadmap recap
+364,2027-12-25,Sat,"12. Responsible AI, career + capstone",Concept,What to learn next
+365,2027-12-26,Sun,"12. Responsible AI, career + capstone",Concept,Day 365: thank you + what's next

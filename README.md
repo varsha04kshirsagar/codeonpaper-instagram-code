@@ -11,6 +11,11 @@ Python, AI and interview prep, explained simply.
 |---|---|---|
 | 1 | AI Agents Explained: build an AI agent in Python | [`day-01-ai-agent`](day-01-ai-agent) |
 
+## 🗓️ 365 Days of AI
+
+A daily series that takes you from AI beginner to advanced in 365 days.
+See the full day-by-day roadmap: [`365-days-of-ai`](365-days-of-ai)
+
 New code is added as new reels come out. ⭐ Star this repo to get updates.
 
 ## Quick start
